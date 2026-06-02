@@ -1,0 +1,27 @@
+{
+  "runtimes": [
+    {
+      "id": "codex",
+      "name": "Codex",
+      "command": "codex --no-alt-screen -c check_for_update_on_startup=false -c hide_full_access_warning=true -c hide_world_writable_warning=true -c hide_rate_limit_model_nudge=true"
+    },
+    {
+      "id": "6487d844-4afd-46af-95f8-a1829b72ca7e",
+      "name": "agy",
+      "command": ""
+    }
+  ],
+  "selectedRuntimeId": "codex",
+  "autoRestartOnRuntimeSwitch": true,
+  "autoStart": true,
+  "nodeExecutable": "auto",
+  "automationsFolder": "",
+  "automationsLastRun": {},
+  "automationsHistory": [],
+  "automationsHistoryLimit": 200,
+  "autoCloseAutomationSessions": true,
+  "autoCloseAutomationSessionsOnIdle": false,
+  "idleTimeoutSeconds": 10,
+  "maxConcurrentSessions": 8,
+  "verboseProxyLogs": false
+}

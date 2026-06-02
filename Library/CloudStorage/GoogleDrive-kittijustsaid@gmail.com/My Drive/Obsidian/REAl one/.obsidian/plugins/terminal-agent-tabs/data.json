@@ -1,0 +1,27 @@
+{
+  "defaultFontSize": 14,
+  "terminalFontFamily": "Menlo, Monaco, \"Courier New\", monospace",
+  "terminalCustomGlyphs": true,
+  "enableOsc52ClipboardSync": true,
+  "enableHookNotifications": false,
+  "enableHookNotificationSound": false,
+  "hookEventsFilePath": "",
+  "hookEventsPollIntervalMs": 1500,
+  "wrapSelectionInCodeBlock": false,
+  "includeNotePathInSelectionSend": false,
+  "enableDebugLogging": false,
+  "defaultCliId": "__default_shell__",
+  "terminalThemeName": "",
+  "cliProfiles": [
+    {
+      "id": "claude",
+      "displayName": "Claude",
+      "executablePath": "claude",
+      "defaultArgs": [],
+      "supportsResume": true,
+      "resumeArgs": [
+        "--resume"
+      ]
+    }
+  ]
+}

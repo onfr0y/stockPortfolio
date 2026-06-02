@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "source": "lean-obsidian-terminal",
+  "vaultPath": "/Users/fr0y/Library/CloudStorage/GoogleDrive-kittijustsaid@gmail.com/My Drive/Obsidian/REAl one",
+  "bridgePath": "/Users/fr0y/Library/CloudStorage/GoogleDrive-kittijustsaid@gmail.com/My Drive/Obsidian/REAl one/.obsidian/hermes/context.json",
+  "updatedAt": "2026-05-23T09:09:39.539Z",
+  "updateTimestamp": 1779527379539,
+  "submitSequence": 1,
+  "attach": {
+    "enabled": true
+  },
+  "terminal": {
+    "id": "terminal-1",
+    "title": "Hermes 1"
+  },
+  "context": null
+}

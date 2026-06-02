@@ -1,0 +1,215 @@
+{
+  "main": {
+    "id": "44898393436c5fb1",
+    "type": "split",
+    "children": [
+      {
+        "id": "052c68a4271cb7d6",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f669b45e1c4bf875",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "b4449de949467586",
+    "type": "split",
+    "children": [
+      {
+        "id": "ee65d1233fa9e247",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "905f3e5792da79a9",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "d34dd428c94d520e",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "tag:#manga",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "50a33f507c44fa76",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "e4417ad41147a4c9",
+    "type": "split",
+    "children": [
+      {
+        "id": "2113602342334656",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9365dec78269bd53",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "202605250929 ielt task 1.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for 202605250929 ielt task 1"
+            }
+          },
+          {
+            "id": "ffae2bd8e176fc00",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "202605250929 ielt task 1.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from 202605250929 ielt task 1"
+            }
+          },
+          {
+            "id": "ac6173cc017277ed",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "7ae086cea68b2c2a",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "31854aef63f11b0d",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "202605250929 ielt task 1.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of 202605250929 ielt task 1"
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "zk-prefixer:Create new unique note": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "f669b45e1c4bf875",
+  "lastOpenFiles": [
+    "01 - Projects/Mathematic/Calculus/01 - Functions and Pre-calculus.md",
+    "01 - Projects/Mathematic/Calculus/03 - Derivatives and Differentiation Rules.md",
+    "01 - Projects/Mathematic/Calculus/02 - Limits and Continuity.md",
+    "01 - Projects/Mathematic/Calculus/sylybus/Calculus sylybus.md",
+    "03 - Resources/book/American psycho/Harry's/202510261447 American Psycho Chapter 1.md",
+    "03 - Resources/book/Manisfesto/202605251240c communist manifesto.md",
+    "03 - Resources/book/The-Brother Karamazov/202605222156 the brother karamazov.md",
+    "03 - Resources/book/The will to power/202605202243 Nietzche's thought on the view to power.md",
+    "04 - Writing/202605231557 ai writing.md",
+    "03 - Resources/book/They myth of sisphus",
+    "05 - Fleeting/202605241416 flelting.md",
+    "03 - Resources/book/They myth of sisphus/202605261752 the myth of sisyphus.md",
+    "01 - Projects/Carl-sumarise/Nietzsche and the Illusion of Free Will.md",
+    "01 - Projects/Carl-sumarise/x`.md",
+    "01 - Projects/Carl-sumarise/Anne Applebaum - The Playbook of Autocrats.md",
+    "01 - Projects/Carl-sumarise/bloomberg-terminal-summary.md",
+    "01 - Projects/Carl-sumarise/Brain-Rot-Research.md",
+    "01 - Projects/Carl-sumarise/How Writing Morning Pages in English Helped Me Think More Clearly.md",
+    "01 - Projects/Carl-sumarise/gemini_cli_update_summary_2026.md",
+    "01 - Projects/Carl-sumarise/lhopital-rule-summary.md",
+    "01 - Projects/Carl-sumarise/The AI Economy Is About to Change.md",
+    "01 - Projects/Carl-sumarise/quantum-physics-beginner-guide.md",
+    "02 - Areas/Economics/Macroeconomics.md",
+    "01 - Projects/C2 Level of English/writing/202605250929 ielt task 1.md",
+    "202605261511 Life-long learning.md",
+    "202605250929 ielt task 1.md",
+    "📑 Calculus Sylybus.md",
+    "03 - Resources/book/Manisfesto"
+  ]
+}
